@@ -1,0 +1,22 @@
+[project]
+name = "codeagent"
+version = "0.1.0"
+description = "AI-powered codebase analysis & documentation MVP"
+authors = [{ name = "Vikram Mandal" }]
+requires-python = ">=3.10"
+dependencies = [
+  "typer>=0.12.3",
+  "rich>=13.7.1",
+  "radon>=6.0.1",
+  "jinja2>=3.1.4",
+  "pyyaml>=6.0.2"
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.35.10"]
+
+[project.scripts]
+codeagent = "codeagent.cli:main"
+
+[tool.setuptools]
+packages = ["codeagent"]
